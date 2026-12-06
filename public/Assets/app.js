@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const otp=document.querySelector('input[name="otp"]');if(otp){otp.addEventListener('input',()=>otp.value=otp.value.replace(/\\D/g,'').slice(0,6));}});
